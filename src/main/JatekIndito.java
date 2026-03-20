@@ -12,6 +12,14 @@ public class JatekIndito {
             System.out.println("toString: " + jatek.toString());
 
             jatek.kezdes(); // csak ez elérhető 
+
+            if (jatek instanceof CsigaVersenyJatek) {
+                CsigaVersenyJatek csv = (CsigaVersenyJatek) jatek;
+                csv.indit();
+            } else if (jatek instanceof KitalalosJatek) {
+                KitalalosJatek kj = (KitalalosJatek) jatek;
+                kj.start();
+            }
         }
     }
 
